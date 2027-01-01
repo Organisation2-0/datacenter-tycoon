@@ -1,0 +1,18 @@
+target/
+*.db
+*.db-shm
+*.db-wal
+*.key
+*.update
+*.old
+updates/
+archive/
+
+trailer-preview/
+trailer-motion/
+trailer-*.mp4
+*.video.mp4
+
+# Server-Quellcode gehoert nur dem Betreiber
+server/
+tools/release.local.ps1
